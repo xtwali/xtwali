@@ -8,8 +8,9 @@
   <img src="https://img.shields.io/badge/INDIA-Physical%20Science%20%C2%B7%20Year%20II-ff2e3b?style=for-the-badge&labelColor=0a0a0f" alt="university"/>
 </p>
 
-
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?lines=Ali+Khan!;Inspired+by+tony+stark+technology!&font=Fira%20Code&center=true&width=600&height=50&duration=4000&pause=1000" alt="Example Usage - README Typing SVG">
+</p>
 
 <p align="center">
   <img src="profile_photo.svg" width="100%" alt="Ali Khan profile card" />
