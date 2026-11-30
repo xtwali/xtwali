@@ -1,8 +1,8 @@
 <svg width="1400" height="800" viewBox="0 0 1400 800" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
+      <stop offset="0%" stop-color="#B91C1C"/>
+      <stop offset="100%" stop-color="#450A0A"/>
     </linearGradient>
 
     <linearGradient id="accentGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -138,183 +138,58 @@
   <g clip-path="url(#mapClip)">
     <g transform="translate(76,182)">
       <animateTransform attributeName="transform" type="translate" values="76,182;76,176;76,182" dur="6s" repeatCount="indefinite"/>
-      
-      <text x="0" y="7.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="0.50s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="17.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="0.55s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="26.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="0.59s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="36.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                           **:*:  . .    +---                                           
-        <animate attributeName="opacity" begin="0.64s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="46.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                       =-.:               . ..--                                        
-        <animate attributeName="opacity" begin="0.68s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="56.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                      -=*-   :  .. : . :::    :.-==                                     
-        <animate attributeName="opacity" begin="0.72s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="65.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                   /               --+* :  .  .      :    :.   .:.=*                                    
-        <animate attributeName="opacity" begin="0.77s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="75.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                   &lt;              *+:+  .      .  .  ..    .    :=.-+                            }      
-        <animate attributeName="opacity" begin="0.81s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="85.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">              1                  --.: :                 .  .  ::. =.*+                                  
-        <animate attributeName="opacity" begin="0.86s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="94.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                 +++*      .                        .:--                      &lt;         
-        <animate attributeName="opacity" begin="0.91s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="104.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                -+:.    .     .                  ..*-*+                     0           
-        <animate attributeName="opacity" begin="0.95s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="114.3" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                =-=*  .       .            .        :+++                                
-        <animate attributeName="opacity" begin="0.99s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="124.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                 =++:                   .     .  .: .:+=                                
-        <animate attributeName="opacity" begin="1.04s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="133.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                 -*=:    .        .    .      .    -==+                                 
-        <animate attributeName="opacity" begin="1.08s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="143.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                  +-::  . :  .               .    .:=*=                   }        /    
-        <animate attributeName="opacity" begin="1.13s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="153.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                  ++.=         .                  -=-=                                  
-        <animate attributeName="opacity" begin="1.17s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="162.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">        &lt;                          *-*..             .          :.*+                {                   
-        <animate attributeName="opacity" begin="1.22s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="172.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                     ++--     . .:           : =*-+                                     
-        <animate attributeName="opacity" begin="1.27s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="182.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                        -+.+           .     *.==                                       
-        <animate attributeName="opacity" begin="1.31s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="192.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                           ====:  . : ::.*-*+*                                          
-        <animate attributeName="opacity" begin="1.35s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="201.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                  0                         =-:. .     .+=**                                            
-        <animate attributeName="opacity" begin="1.40s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="211.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                            -*-.   .    +.*+                                            
-        <animate attributeName="opacity" begin="1.44s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="221.3" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                            +*:= .      ===-                         &gt;                  
-        <animate attributeName="opacity" begin="1.49s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="231.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                  ==*.. :.     :     .       . . :.-=                                   
-        <animate attributeName="opacity" begin="1.53s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="240.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                 +=::  :    : .      :   .. .     +:-*                                  
-        <animate attributeName="opacity" begin="1.58s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="250.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                ==..   . ..::   :  .               ..-+                                 
-        <animate attributeName="opacity" begin="1.62s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="260.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      }                        +*.:   .     :          .  ::    :.    -.-*                              
-        <animate attributeName="opacity" begin="1.67s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="269.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                              ++.+       . :  .           .:       :   *.=-                             
-        <animate attributeName="opacity" begin="1.71s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="279.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                            -*:= :    :   : .  ..           :.          -*-*                            
-        <animate attributeName="opacity" begin="1.76s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="289.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                           =++-     .     .                    : .  . .   -*++            /             
-        <animate attributeName="opacity" begin="1.80s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="299.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                         =*.=     .       .   . :        .  .  :     ..:  -:**                          
-        <animate attributeName="opacity" begin="1.85s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="308.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                        *+.:    : .            :     .  . :  .  ...        *:-+                         
-        <animate attributeName="opacity" begin="1.90s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="318.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                       =*.:   .       .     .   :          :    ::     :      :.+-  &lt;                   
-        <animate attributeName="opacity" begin="1.94s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="328.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">         {            +=.+  :           +*++*-=+*=--*---=***++-*     .         ..+*                     
-        <animate attributeName="opacity" begin="1.98s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="338.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                    =-+= .  .   .       *++=+-=+-=--=*=++++-*-*=        :   .   -+-=            1       
-        <animate attributeName="opacity" begin="2.03s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="347.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                   -+:-   :.:           +-+       #    #+   = -*  :.       .     +.-*                   
-        <animate attributeName="opacity" begin="2.08s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="357.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">    }{            +=:: . :      .      .*- =+  + #++# =# #+ = =-     .  .         .+=+-                 
-        <animate attributeName="opacity" begin="2.12s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="367.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                =+=..:  :               +=# # =   == +   +=   =+           .     :  ...++          1    
-        <animate attributeName="opacity" begin="2.17s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="376.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">              --.*..     :              --=#+ #=##=# =#= =   ===   : :.        .  :: .=*-               
-        <animate attributeName="opacity" begin="2.21s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="386.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">             -*+. .            +**--+.++-*=+ = #= #  #+##== =+-++.....*-*     : :     .-*-              
-        <animate attributeName="opacity" begin="2.25s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="396.3" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">            -=:-  0       .    =*+:-.-:***-+--++=-=-*--+-*=-*-**...:*:===       .       ..*-            
-        <animate attributeName="opacity" begin="2.30s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="406.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">          -+:+.   . : :  :     ===:-+=*--==+*+*=*+*--*=*-=-**=-==*++==:*=: .  ..      : ..*-*           
-        <animate attributeName="opacity" begin="2.34s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="415.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">         =-.-   .   :    .     :.. .     . .. .     ...  ..        .  ::     :         :  ..-*          
-        <animate attributeName="opacity" begin="2.39s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="425.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">        --.- ::.    . :        .   ..      :.   . .      . : :.  :   ...      :           :  +:=*       
-        <animate attributeName="opacity" begin="2.43s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="435.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      1+=-      .    .      .               :    :    .   :        .   .  .    .     :    :  .+-+       
-        <animate attributeName="opacity" begin="2.48s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="444.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      -+:-          :: :             .           . .     .  .. ..  .       :.              :  *.--      
-        <animate attributeName="opacity" begin="2.52s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="454.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      *=:.   . .        :             .  .   .::            :       .    :.      . .     .     **=-     
-        <animate attributeName="opacity" begin="2.57s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="464.4" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">     --*1. .                 .  :  .      . .   ..         :          . :.                  . -/+=      
-        <animate attributeName="opacity" begin="2.61s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="474.1" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      *+.1      :    .  .:        ::       :     :  :   .            . :       :   :    .  .  :.--      
-        <animate attributeName="opacity" begin="2.66s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="483.8" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">     ++.+&lt;   :   : :    . .:    ..  . .:::     . :.       . .    :     .           . .        -.=+      
-        <animate attributeName="opacity" begin="2.71s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="493.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">      =+*.  .     .             ::.   . . .    . :..:         :     .   .:  .:         .     :+.++      
-        <animate attributeName="opacity" begin="2.75s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="503.3" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="2.79s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="513.0" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="2.84s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="522.7" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="2.88s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="532.5" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="2.93s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="542.2" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="2.98s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="551.9" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="3.02s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
-      <text x="0" y="561.6" font-family="'JetBrains Mono',monospace" font-size="9.19" letter-spacing="0.5" fill="url(#mapGrad)" opacity="0">                                                                                                        
-        <animate attributeName="opacity" begin="3.06s" dur="0.35s" from="0" to="1" fill="freeze"/>
-      </text>
+      <text x="0" y="10" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.0s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="21" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.02s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="32" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.04s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="43" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.06s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="54" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.08s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="65" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################################################################################<animate attributeName="opacity" begin="0.1s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="76" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#############################################%@@%###################################################<animate attributeName="opacity" begin="0.12s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="87" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################################%%%%%%%#%@@@##################################################<animate attributeName="opacity" begin="0.14s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="98" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#####################################%%@@@@@@@%@@@%%@@@@%###########################################<animate attributeName="opacity" begin="0.16s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="109" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">###############################%%%%%%@@@@@@@@@@@@@@@@@@@@@%###%#####################################<animate attributeName="opacity" begin="0.18s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="120" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#############################%@%%@@@@@@@@@@@@@@@@@@@@@@@@@@@%@@#%%%#################################<animate attributeName="opacity" begin="0.2s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="131" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#############################@@%@@@@@#%@@@@@@@@@@@@@@@@@%%@@@@@@@@@@%###############################<animate attributeName="opacity" begin="0.22s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="142" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#############################%@@@@@@@%@%%@@@@@@@@@@@@@@%##@@@@@@@@@@@%##############################<animate attributeName="opacity" begin="0.24s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="153" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">##########################@%%@@@@@@@@@@@@@@@@@@@@@@@@@@@@%%@@@@@@@@@@###############################<animate attributeName="opacity" begin="0.26s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="164" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@%@@@@@@@@@@%%%@############################<animate attributeName="opacity" begin="0.28s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="175" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################%@@@@@@@@@@@@@#+=*@@@@%@@@@@@@@@@@@@@@@@@@@@%#@@###########################<animate attributeName="opacity" begin="0.3s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="186" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">##########################%@@@%@@@@@@@@-::=##*+#@@%+#@%@@@@@@@@@@@@@@%#%############################<animate attributeName="opacity" begin="0.32s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="197" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################%@@@%#%%@@@@@@#=--:=*%@%#*+=#%#@@@@@@@@@@@@@%##############################<animate attributeName="opacity" begin="0.34s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="208" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################%@@@@@@%@@@*-*#*-::+#*+===+***-+@@@@%##%@@@@###############################<animate attributeName="opacity" begin="0.36s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="219" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################%@@@@@@**####+++#--++*@@@=*::*@@+----*@@%*##############################<animate attributeName="opacity" begin="0.38s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="230" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################@@@@@@@#++++*%#:=*--::*@%++:--*=:=+=-:%@################################<animate attributeName="opacity" begin="0.4s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="241" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">###############################%@@*#+=+*@@%-:=+==+=+=-::-:::-++-:-%#################################<animate attributeName="opacity" begin="0.42s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="252" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">##################################%+#=:-#%+*-::----:::-----:----+###################################<animate attributeName="opacity" begin="0.44s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="263" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">##################################%-*%===-:----:::-------:-%###%%###################################<animate attributeName="opacity" begin="0.46s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="274" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">##################################%#=**::--::---------::--%@@@%#*###################################<animate attributeName="opacity" begin="0.48s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="285" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">####################################%#%*-:::------::::=+-:#%*#######################################<animate attributeName="opacity" begin="0.5s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="296" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#######################################%#+=--::::--=*%#=-:+%*#######################################<animate attributeName="opacity" begin="0.52s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="307" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#############################################***#%@@%+::---%########################################<animate attributeName="opacity" begin="0.54s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="318" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">###############################################@@%#=::----:+%*%#####################################<animate attributeName="opacity" begin="0.56s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="329" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################################%#+=#:::----::-++ -%####################################<animate attributeName="opacity" begin="0.58s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="340" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">########################################%##%= .+#-----::-++:   .+*##################################<animate attributeName="opacity" begin="0.6s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="351" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#####################################**=-:::   #=:---:=++:     .   .-=+*############################<animate attributeName="opacity" begin="0.62s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="362" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">###############################%*+-:.     . .: .++-:-*=:...    .         .-=*%######################<animate attributeName="opacity" begin="0.64s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="373" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################*##:         ..::::. -*-*= .-:::. .     ..       :%#####################<animate attributeName="opacity" begin="0.66s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="384" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################%#.    .     ...   ...:#= ...  ....    ..  ..     -%####################<animate attributeName="opacity" begin="0.68s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="395" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">############################=      ..            ......           .. ..        +%*##################<animate attributeName="opacity" begin="0.7s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="406" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################*%=        .            ....            .: ..          *%##################<animate attributeName="opacity" begin="0.72s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="417" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################*%=   ..  .             .               ....           +%*#################<animate attributeName="opacity" begin="0.74s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="428" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">########################*#*     ..... .          .               .:-   ....    :%###################<animate attributeName="opacity" begin="0.76s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="439" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#########################%:       ..=..         ..               .*. ....      .%###################<animate attributeName="opacity" begin="0.78s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="450" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#######################%*:      ... +-. ..                    .::*- ..          *%##################<animate attributeName="opacity" begin="0.8s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="461" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################%*          . +*++=+#+==-----::::....---==-: . ...        *%*#################<animate attributeName="opacity" begin="0.82s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="472" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################%+   .......-*==#=+++------=========#= .         ..     ..####################<animate attributeName="opacity" begin="0.84s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="483" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################## .........-==+%@%-::::::::::::::::-*.    ..     . .. ..*%###################<animate attributeName="opacity" begin="0.86s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="494" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################%=   ....      ..:=*++=--::::-------:-*:    .. .     :.:#%*###################<animate attributeName="opacity" begin="0.88s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="505" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################%.   .      .    -+=--=++++=--::::::-:-*=    . .. ..:::#%*####################<animate attributeName="opacity" begin="0.9s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="516" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">########################:    ..  .   -+=:::::::-++*+++==---:::*+:  .. ::::..#%*#####################<animate attributeName="opacity" begin="0.92s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="527" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">######################*##.   .. .. :*=::----===++++****==++++=+%=  .. ...:-*%*######################<animate attributeName="opacity" begin="0.94s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="538" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">#######################*%#-:::. . +#===++++***++=--:.....::-*-== ...-===*###########################<animate attributeName="opacity" begin="0.96s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
+      <text x="0" y="549" font-family="'JetBrains Mono',monospace" font-size="10" xml:space="preserve" fill="#7F1D1D" opacity="0">###############################. =#+#*+++=--:.          ....:+=-++=++-::+%*#########################<animate attributeName="opacity" begin="0.98s" dur="0.35s" from="0" to="1" fill="freeze"/></text>
     </g>
-    <rect x="62" y="174" width="590" height="2.5" fill="#2563EB" opacity="0.15">
+    <rect x="62" y="174" width="590" height="2.5" fill="#7F1D1D" opacity="0.15">
       <animate attributeName="y" values="174;738;174" dur="5s" repeatCount="indefinite"/>
     </rect>
   </g>
