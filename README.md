@@ -1,10 +1,4 @@
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Ali+Khan!;Inspired+by+tony+stark!+&font=Fira%20Code&center=true&width=600&height=50&duration=4000&pause=1000" alt="Example Usage - README Typing SVG">
-</p>
-
-
 <!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
-
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=radasanuflorin&style=for-the-badge&color=ff2e3b&label=PROFILE+VIEWS" alt="views"/>
