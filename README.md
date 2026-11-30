@@ -1,11 +1,3 @@
-<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=radasanuflorin&style=for-the-badge&color=ff2e3b&label=PROFILE+VIEWS" alt="views"/>
-  <img src="https://img.shields.io/badge/STATUS-AVAILABLE-3ddc84?style=for-the-badge&labelColor=0a0a0f" alt="available"/>
-  <img src="https://img.shields.io/badge/LOCATION-Nasik%2C%20-ff8a2a?style=for-the-badge&labelColor=0a0a0f&logo=googlemaps&logoColor=ff8a2a" alt="location"/>
-  <img src="https://img.shields.io/badge/INDIA-Physical%20Science%20%C2%B7%20Year%20II-ff2e3b?style=for-the-badge&labelColor=0a0a0f" alt="university"/>
-</p>
 
 
 <p align="center">
