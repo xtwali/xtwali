@@ -13,7 +13,6 @@
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0f,50:ff2e3b,100:0a0a0f&height=2" width="100%"/>
 
 
-## `> ./snake --eat-contributions`
 
 <p align="center">
   <picture>
