@@ -7,7 +7,7 @@
  <p align="center">
   <a href="mailto:alikhan.resume58@gmail.com"><img src="https://img.shields.io/badge/Gmail-alikhan.resume58gmail.com-ff2e3b?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" alt="email"/></a>
   <a href="https://www.instagram.com/xtwali/"><img src="https://img.shields.io/badge/Instagram-%40xtwali-ff2e3b?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0f" alt="instagram"/></a>
-  <a href="https://github.com/xtwali"><img src="https://img.shields.io/github/followers/radasanuflorin?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=ff2e3b&labelColor=0a0a0f" alt="followers"/></a>
+  <a href="https://github.com/xtwali"><img src="https://img.shields.io/github/followers/xtwali?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=ff2e3b&labelColor=0a0a0f" alt="followers"/></a>
 </p>
 
 
@@ -16,9 +16,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/radasanuflorin/radasanuflorin/output/snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/radasanuflorin/radasanuflorin/output/snake-light.svg"/>
-    <img alt="contribution snake" src="https://raw.githubusercontent.com/radasanuflorin/radasanuflorin/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/xtwali/xtwali/output/snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/xtwali/xtwali/output/snake-light.svg"/>
+    <img alt="contribution snake" src="https://raw.githubusercontent.com/xtwali/xtwali/output/snake-dark.svg"/>
   </picture>
 </p>
 
