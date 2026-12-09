@@ -10,7 +10,7 @@
   <a href="https://github.com/xtwali"><img src="https://img.shields.io/github/followers/radasanuflorin?style=for-the-badge&logo=github&logoColor=white&label=Followers&color=ff2e3b&labelColor=0a0a0f" alt="followers"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0a0a0f,50:ff2e3b,100:0a0a0f&height=2" width="100%"/>
+
 
 
 
